@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="styles/style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Todo List</h1>
+        <div class="stats">
+            <span id="totalTodos">0</span> Total | 
+            <span id="completedTodos">0</span> Selesai | 
+            <span id="pendingTodos">0</span> Pending
+        </div>
+
+        <div class="input-container">
+            <input 
+                type="text" 
+                id="todoInput" 
+                placeholder="Tambah todo baru..." 
+                autocomplete="off"
+            >
+            <button id="addBtn">Tambah</button>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="active">Aktif</button>
+            <button class="filter-btn" data-filter="completed">Selesai</button>
+        </div>
+
+        <ul id="todoList"></ul>
+
+        <button class="clear-all" id="clearAllBtn">Hapus Semua Selesai</button>
+    </div>
+
+    <script src="src/script.js"></script>
+</body>
+</html>
